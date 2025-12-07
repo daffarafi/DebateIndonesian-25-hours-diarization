@@ -1,0 +1,23 @@
+# Ignore large audio files (stored in Google Drive)
+audio/
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+# Ignore temporary files
+temp_audio_parallel/
+*.tmp
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
