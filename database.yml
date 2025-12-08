@@ -1,19 +1,19 @@
 Databases:
-  DebateIndonesianLarge: dataset_25_hours\audio/{uri}.wav
+  DebateIndonesianLarge: audio/{uri}.wav
 
 Protocols:
   DebateIndonesianLarge:
     SpeakerDiarization:
       Default:
         train:
-            uri: dataset_25_hours\lists/train.meetings.txt
-            annotation: dataset_25_hours\rttms/train/{uri}.rttm
-            annotated: dataset_25_hours\uems/train/{uri}.uem
+            uri: lists/train.meetings.txt
+            annotation: rttms/train/{uri}.rttm
+            annotated: uems/train/{uri}.uem
         development:
-            uri: dataset_25_hours\lists/dev.meetings.txt
-            annotation: dataset_25_hours\rttms/dev/{uri}.rttm
-            annotated: dataset_25_hours\uems/dev/{uri}.uem
+            uri: lists/dev.meetings.txt
+            annotation: rttms/dev/{uri}.rttm
+            annotated: uems/dev/{uri}.uem
         test:
-            uri: dataset_25_hours\lists/test.meetings.txt
-            annotation: dataset_25_hours\rttms/test/{uri}.rttm
-            annotated: dataset_25_hours\uems/test/{uri}.uem
+            uri: lists/test.meetings.txt
+            annotation: rttms/test/{uri}.rttm
+            annotated: uems/test/{uri}.uem
